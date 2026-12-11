@@ -1,5 +1,12 @@
 # Change Log
 
+## [2.4.2](https://github.com/networknt/light-session-4j/tree/2.4.2) (2026-12-11)
+
+**Commits:**
+
+- upgrade to version 2.4.2 before release in patch branch ([0244fc3](https://github.com/networknt/light-session-4j/commit/0244fc3b1858a00d6d26672b0e6c43bd486f503c)) (by Steve Hu)
+- upgrade jackson to 2.22.4 from 2.22.3 ([3dc81da](https://github.com/networknt/light-session-4j/commit/3dc81da76d5b7a92dc45f439ca38f4951d5c426a)) (by Steve Hu)
+
 ## [2.4.1](https://github.com/networknt/light-session-4j/tree/2.4.1) (2026-10-11)
 
 **Commits:**
