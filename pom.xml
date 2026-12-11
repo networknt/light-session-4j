@@ -104,7 +104,7 @@
         <version.hazelcast>5.7.0</version.hazelcast>
         <version.undertow>2.4.4.Final</version.undertow>
         <version.snakeyaml>2.7</version.snakeyaml>
-        <version.redisson>4.8.0</version.redisson>
+        <version.redisson>4.9.0</version.redisson>
         <version.hikaricp>7.1.0</version.hikaricp>
         <version.mysql>26.10.0</version.mysql>
         <version.postgres>42.7.15</version.postgres>
